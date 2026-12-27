@@ -1,6 +1,6 @@
 ![Dhruv Goyal](https://raw.githubusercontent.com/dhruv-7808/dhruv-7808/main/assets/hero-banner.png)
 
-I'm the Co-Founder & Design Head at [Zen-Z](https://zen-z.site), where I design and build real products end to end — from the campus app students use every day to the admin dashboard that runs it.<br>
+I'm the Co-Founder & CTO at [Zen-Z](https://zen-z.site), where I design and build real products end to end — from the campus app students use every day to the admin dashboard that runs it.<br>
 B.Tech CSE student at Jaipur National University, Jaipur (Class of 2028, CGPA 9.0), mostly self-taught.<br>
 I build on my own outside Zen-Z too — Reel Count was designed and shipped solo in a week.<br>
 Open to Frontend / Full-Stack / Mobile internships, based in Jaipur, Rajasthan.
